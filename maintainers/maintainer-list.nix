@@ -25355,6 +25355,11 @@
     githubId = 2389333;
     name = "Andy Tockman";
   };
+  taeruAlethea = {
+    name = "Taeru";
+    github = "TaeruAlethea";
+    githubId = 61478538;
+  };
   teatwig = {
     email = "nix@teatwig.net";
     name = "tea";
